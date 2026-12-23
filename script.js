@@ -163,7 +163,8 @@
       event.preventDefault();
       const inquiry = buildInquiry();
       if (!inquiry) return;
-      const url = `https://wa.me/60192854346?text=${encodeURIComponent(inquiry.body)}`;
+      const encodedText = encodeURIComponent(inquiry.body).replace(/'/g, "%27");
+      const url = `https://api.whatsapp.com/send?phone=60192854346&text=${encodedText}`;
       window.open(url, "_blank", "noopener,noreferrer");
       if (feedback) {
         feedback.textContent = "Opening WhatsApp with your pre-filled inquiry...";
