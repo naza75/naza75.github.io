@@ -1569,12 +1569,202 @@ a.c-value:hover {
   }
 }
 
+/* Pictures & Vector Diagrams */
+.editorial-figure {
+  margin: 44px 0 0;
+}
+
+.figure-frame {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--navy);
+  box-shadow: var(--shadow-md);
+  aspect-ratio: 16 / 9;
+}
+
+.figure-frame-compact {
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.figure-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.figure-caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 12px;
+  font-size: 0.87rem;
+  color: var(--text-muted);
+}
+
+.figure-caption-compact {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.caption-tag {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 3px 8px;
+  border-radius: 5px;
+  background: var(--teal-tint);
+  color: var(--teal);
+  flex-shrink: 0;
+}
+
+/* Featured Excel Card Split Layout */
+.featured-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+  gap: clamp(24px, 3.5vw, 40px);
+  align-items: center;
+}
+
+.featured-copy {
+  display: flex;
+  flex-direction: column;
+}
+
+.featured-media {
+  margin: 0;
+}
+
+/* SVG Diagram Cards */
+.diagram-card {
+  margin: 40px 0 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: clamp(20px, 3vw, 30px);
+  box-shadow: var(--shadow-sm);
+}
+
+.diagram-card-alt {
+  background: var(--bg-alt);
+}
+
+.diagram-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px 28px;
+  margin-bottom: 20px;
+}
+
+.diagram-kicker {
+  display: block;
+  color: var(--teal);
+  margin-bottom: 6px;
+}
+
+.diagram-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.12rem, 1.8vw, 1.32rem);
+  color: var(--navy);
+  margin: 0;
+  line-height: 1.25;
+}
+
+.diagram-sub {
+  margin: 0;
+  font-size: 0.89rem;
+  color: var(--text-secondary);
+  max-width: 44ch;
+}
+
+.diagram-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 4px;
+}
+
+.diagram-svg {
+  width: 100%;
+  min-width: 680px;
+  height: auto;
+  display: block;
+}
+
+/* Sectors Feature Banner */
+.sectors-feature {
+  margin: 0 0 36px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(280px, 0.92fr);
+  gap: clamp(24px, 4vw, 44px);
+  align-items: center;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: clamp(18px, 3vw, 28px);
+}
+
+.sectors-feature-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sectors-feature-kicker {
+  color: var(--teal);
+}
+
+.sectors-feature-body h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.2rem, 2vw, 1.48rem);
+  line-height: 1.22;
+  color: var(--navy);
+  margin: 0;
+}
+
+.sectors-feature-body p {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+}
+
+.context-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.context-pills span {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: #FFFFFF;
+  color: var(--navy);
+  border: 1px solid var(--border);
+}
+
 /* Responsive Breakpoints */
 @media (max-width: 980px) {
   .hero-inner,
   .section-grid-about,
   .case-study,
-  .contact-grid {
+  .contact-grid,
+  .featured-split,
+  .sectors-feature {
     grid-template-columns: 1fr;
   }
 
